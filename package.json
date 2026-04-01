@@ -1,0 +1,17 @@
+{
+  "name": "metacoin-box",
+  "version": "2.1.0",
+  "description": "",
+  "scripts": {
+    "dev": "lite-server -c ./bs-config.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "migrate": "bash scripts/migrate-and-setup.sh"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@openzeppelin/contracts": "5.4.0",
+    "@openzeppelin/contracts-upgradeable": "5.4.0",
+    "chalk": "^2.4.1",
+    "lite-server": "^2.5.4"
+  }
+}

@@ -1,0 +1,15 @@
+
+src/js/metacoin-config.js
+node_modules
+build
+.env
+
+.DS*
+
+migrations/
+scripts/
+src/
+test/
+tronbox*
+pnpm*
+bs*
